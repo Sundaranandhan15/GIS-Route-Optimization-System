@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+googlemaps
+scikit-learn
+pandas
+numpy
+networkx
+python-dotenv
+httpx
